@@ -1,0 +1,121 @@
+-----------------<JB High ~ 蒸発 美人> by The JB Team 2009------------------
+
+
+	Thank you for installing JB High on your machine. The
+	code to the videogame was released in Christmas 2026 as
+	a gift to all the collaborators, researchers and experi-
+	ments who have helped contribute to the development of
+	The JB Project. This document is best viewed at 800 x 
+	600 resolution or larger and serves to provide instruct-
+	ions on running the game. Disclaimers are included as
+	the game could potentially be shocking to outsiders.
+
+
+--------------------------------DISCLAIMERS--------------------------------
+--	JB High utilizes intentional cues to induce behavioral
+	patterns and psychological responses. Player behaviour
+	was originally collected strictly for research as ways
+	of adding to the gameplay experience. This notice is
+	provided for legal informational purposes and Lord JB
+	will not be held responsible for any damage caused to
+	the player's computer equipment or well-being.
+
+--	Parts of the program's files had to be altered before
+	being released to the public. Only sensitive infor-
+	mation was removed or skewed, with the game's integrity
+	being completely preserved. This comprises of elements
+	which players would not feel or be affected by during
+	the game.
+
+--	JB High's files contain graphic imagery and depictions
+	of violence as part of the atmosphere and gameplay
+	experience. All instances of such imagery are sourced
+	from fictional material and all content is presented
+	strictly within the context of a fictional game without
+	condoning real-world ideologies, violence or harmful
+	behaviour.
+
+--	All characters depicted in JB High are of at least 19
+	years of age, with no intention of portraying them as
+	any younger. Likewise, JB High is not intended for
+	children or teenagers or any other persons with
+	dangerously malleable psyches.
+
+--	Player discretion is demanded.
+--------------------------------DISCLAIMERS--------------------------------
+
+
+
+---------------------------------COMPILING---------------------------------
+	1 - Open "high.dme" with BYOND's Dream Maker program.
+
+	2 - Click on the top menu option "Build".
+
+	3 - Select the first option "Compile".
+---------------------------------COMPILING---------------------------------
+
+
+	JB High was built and compiled with BYOND 516.1689.
+
+	If there are any compilation errors, please downgrade
+	your version of Dream Maker. Otherwise, a file called
+	"high.dmb" will be created in the same folder.
+
+
+---------------------------------EXECUTION---------------------------------
+	1 - Open BYOND's Dream Daemon program.
+
+	2 - On Dream Daemon, click the "..." box next to the
+		selection bar that says "File:".
+
+	3 - Select "high.dmb" from the game's folder.
+
+	4 - Set Security to "Trusted".
+
+	5 - For your game to appear on the BYOND hub, configure
+		the Port option and set Visibility to "Public".
+
+	6 - Click the green "GO".
+
+	7 - To join, click the yellow sign.
+		To shut down the game, click the red "STOP".
+---------------------------------EXECUTION---------------------------------
+
+
+
+-------------------------------CONFIGURATION-------------------------------
+	You can not start a round in the game without administr-
+	ative powers. To give yourself the position of Host, you
+	will have to edit the "admins.txt" file inside the
+	"config" folder. Other administrative ranks have been
+	removed from the public version of the game.
+
+	Inside "admins.txt", type out the simplified version of
+	your BYOND username in a new line. This is your username
+	without spaces, capitalized letters or non-alphanumeric
+	characters. "I Love JBStation" becomes "ilovejbstation".
+	Add on " - Host" afterwards. To put the changes into
+	effect, save the file and restart the game server.
+
+	JB High comes with code for whitelisting players, turned
+	off by default in the public build. To turn it on, you
+	will have to edit the "config.txt" file inside the
+	"config" folder;
+	change the "# AUTHENTICATION" line to "AUTHENTICATION".
+
+	To add players to the whitelist, add their non-simpli-
+	fied username inside quotation marks into any of the
+	list variables in the first 7 lines of
+	"code/game/verbs/ooc.dm" and recompile the game.
+	These variables are for different ranks which only work
+	in the original version of The JB Project and their
+	influences on any in-game mechanics have been edited
+	out from the public build.
+-------------------------------CONFIGURATION-------------------------------
+
+
+	To my father, thank you. To my mother, farewell.
+	And to all the students, congratulations.
+	
+	
+---------------------------------THANK YOU---------------------------------

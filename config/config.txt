@@ -1,0 +1,37 @@
+# log OOC channel
+LOG_OOC
+
+# log client Say 
+LOG_SAY
+
+# log admin actions
+LOG_ADMIN
+
+# log client access (logon/logoff)
+LOG_ACCESS
+
+# log game actions (start of round, results, etc.)
+LOG_GAME
+
+# log client Whisper
+# LOG_WHISPER
+
+# probablities for game modes chosen in "secret" and "random" modes
+# default probablity is 1, increase to make that mode more likely to be picked
+# set to 0 to disable that mode
+PROBABILITY EXTENDED 0
+PROBABILITY CULPRIT 150
+PROBABILITY APOSTLE 150
+PROBABILITY PARASITE 150
+PROBABILITY HEIST 150
+PROBABILITY DISTRUST 20
+PROBABILITY DELIRIUM 30
+
+# jb authentication
+# AUTHENTICATION
+
+# disable abandon mob
+NORESPAWN
+
+# disable latejoining
+NOLATEJOIN
