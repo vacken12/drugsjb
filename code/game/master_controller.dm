@@ -40,6 +40,8 @@ datum/controller/game_controller
 		for(var/atom/float in floating_atoms)	float_animation(float)
 		sleep(-1)
 		ticker.process()
+		for(var/datum/sex_controller/S in sex_controllers)
+			S.process()
 		sleep(world.timeofday+10-start_time)
 		spawn process()
 		return 1

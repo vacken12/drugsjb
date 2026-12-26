@@ -44,6 +44,7 @@
 #include "code\game\sound.dm"
 #include "code\game\throwing.dm"
 #include "code\game\turf.dm"
+#include "code\game\erp_panel\sexcon.dm"
 #include "code\game\gamemodes\game_mode.dm"
 #include "code\game\gamemodes\gameticker.dm"
 #include "code\game\gamemodes\objective.dm"
